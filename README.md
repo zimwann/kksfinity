@@ -12,6 +12,8 @@ The installer has no publisher signature yet, so Windows may show "Windows prote
 
 The app checks this page for new versions and can install them when you close it. You can turn that off in **Settings & presets**.
 
+Need help? Join the [KKSFinity Discord server](https://discord.gg/yyjVzbHU3j).
+
 KKSFinity is not an official TikTok product and is not affiliated with TikTok.
 
 ## Help translate
